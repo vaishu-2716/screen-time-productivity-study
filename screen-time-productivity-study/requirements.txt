@@ -1,0 +1,9 @@
+# Core analysis stack
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10          # Pearson / Spearman correlation
+statsmodels>=0.14    # OLS regression with p-values, R², confidence intervals
+matplotlib>=3.7      # one-page report figure
+
+# Dev / testing
+pytest>=7.4

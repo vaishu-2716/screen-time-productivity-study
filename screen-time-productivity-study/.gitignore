@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local-only preview page (not part of the deliverable)
+preview.html
+
+# NOTE: data/* and reports/* ARE committed on purpose so the repo shows the
+# dataset + findings without running the pipeline. Everything is reproducible
+# via `python src/run_pipeline.py`.
